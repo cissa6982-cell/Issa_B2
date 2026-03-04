@@ -1,0 +1,96 @@
+    1  git --version
+    2  git clone https://github.com/liaudet/PremierProjet.git
+    3  cd Desktop
+    4  git clone https://github.com/liaudet/PremierProjet.git
+    5  git clone https://github.com/liaudet/newletters.git
+    6  cd desktop
+    7  git clone https://github.com/liaudet/newletters.git
+    8  cd Desktop
+    9  git clone https://github.com/rockwe/newletters.git
+   10  cd newletters
+   11  git branche Iscom
+   12  git branch Iscom
+   13  git checkout Iscom
+   14  ls
+   15  v1 Procfile
+   16  ls
+   17  git clone https://github.com/rockwe/newletters.git
+   18  git clone https://github.com/rockwe/newletters.git 
+   19  cd newletters
+   20  ls
+   21  pwd
+   22  git status
+   23  git add Procfile
+   24  git commit -m "Ajout du prénom Issa dans le Procfile
+   25  git commit -m "Ajout du prénom Issa dans le Procfile"
+   26  git commit -m "Ajout du prénom Issa dans le Procfile"
+   27  git config --global user.email "issa@example.com"
+   28  git config --global user.name "Issa"
+   29  git commit -m "Ajout du prénom Issa dans le Procfile"
+   30  git config --global user.name rock
+   31  git push
+   32  git push origin
+   33  git remote origin 
+   34  git push -u Iscom
+   35  git push -u origin Iscom
+   36  git push --set-upstream origin Iscom
+   37  git push --set-upstream origin Iscom
+   38  git push --set-upstream origin Iscom
+   39  # 1. Crée le dossier principal
+   40  mkdir ton_prenom_B2
+   41  # 2. Entre dans ce dossier
+   42  cd ton_prenom_B2
+   43  # 3. Initialise le dépôt Git
+   44  git init
+   45  $ # 1. Crée le dossier principal
+   46  mkdir Issa_B2
+   47  # 2. Entre dans ce dossier
+   48  cd Issa_B2
+   49  # 3. Initialise le dépôt Git
+   50  # 1. Crée le dossier principal
+   51  mkdir Issa_B2
+   52  # 2. Entre dans ce dossier
+   53  cd Issa_B2
+   54  # 3. Initialise le dépôt Git
+   55  git init
+   56  # 1. Affiche les infos de base
+   57  whoami
+   58  date
+   59  pwd
+   60  # 2. Crée la structure demandée
+   61  mkdir Linux1 Linux2
+   62  touch Linux1/fichier1 Linux2/fichier2
+   63  # 3. Ajoute le texte dans les deux fichiers
+   64  echo "Bienvenue dans le TD" > Linux1/fichier1
+   65  echo "Bienvenue dans le TD" > Linux2/fichier2
+   66  # 4. Vérifie les permissions et le contenu (Prend des captures ici si besoin)
+   67  ls -l Linux1
+   68  ls -l Linux2
+   69  cat Linux1/fichier1
+   70  cat Linux2/fichier2
+   71  # Crée ton espace de travail
+   72  mkdir ton_prenom_B2
+   73  cd ton_prenom_B2
+   74  git init
+   75  # Réalise la partie 1 (Linux)
+   76  whoami
+   77  date
+   78  pwd
+   79  mkdir Linux1 Linux2
+   80  touch Linux1/fichier1 Linux2/fichier2
+   81  echo "Bienvenue dans le TD" > Linux1/fichier1
+   82  echo "Bienvenue dans le TD" > Linux2/fichier2
+   83  # Vérifie et enregistre l'historique (Consigne image 1)
+   84  ls -l Linux1
+   85  ls -l Linux2
+   86  history > historique_commandes.txt
+   87  # Enregistre sur Git (Consigne image 2)
+   88  git add .
+   89  git commit -m "Ajout des fichiers de la partie 1"
+   90  cd ..
+   91  mv ancien_nom ton_Issa_Cyber
+   92  mv ton_prenom_B2 ton_Issa_Cyber
+   93  ls
+   94  rm -rf ton_Issa_Cyber/
+   95  ls
+   96  history > historique_Issa.txt
